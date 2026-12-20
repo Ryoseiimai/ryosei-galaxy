@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T00:44:00.611379+09:00",
+  "updated_at": "2026-12-21T01:14:03.677321+09:00",
   "today": {
     "done": 2,
     "started": 2,
@@ -108,7 +108,7 @@
       "label": "R6969 を更新"
     }
   ],
-  "active_now": 8,
+  "active_now": 9,
   "agents": [
     {
       "dept": "謝罪部（ごめん！部）",
@@ -130,13 +130,13 @@
     },
     {
       "dept": "GALAXYマーケット部",
-      "state": "done",
+      "state": "idle",
       "current": "R6973 を完了（証拠つき）",
       "since": "2026-12-21T00:14:04+09:00"
     },
     {
       "dept": "営業部",
-      "state": "done",
+      "state": "idle",
       "current": "R6974 を完了（証拠つき）",
       "since": "2026-12-21T00:17:23+09:00"
     },
