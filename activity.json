@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-21T23:46:55.592190+09:00",
+  "updated_at": "2026-12-22T00:16:59.751818+09:00",
   "today": {
-    "done": 11,
-    "started": 11,
-    "received": 43
+    "done": 0,
+    "started": 0,
+    "received": 0
   },
   "total_done": 2240,
   "feed": [
@@ -108,7 +108,7 @@
       "label": "担当AIが R7002 に着手"
     }
   ],
-  "active_now": 21,
+  "active_now": 22,
   "agents": [
     {
       "dept": "謝罪部（ごめん！部）",
